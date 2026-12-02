@@ -1,5 +1,37 @@
 [
   {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adini sunucunun IP adresine ceviren sistemdir.",
+    "ornek": "Tarayiciya bozok.edu.tr yazinca once DNS sorgusu yapilir."
+  },
+  {
+    "id": 2,
+    "terim": "Durum kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun istegin sonucunu bildirmek icin dondurdugu uc basamakli sayidir.",
+    "ornek": "Sayfa bulunamadiginda 404, istek basarili oldugunda 200 doner."
+  },
+  {
+    "id": 3,
+    "terim": "HTTPS",
+    "ingilizce": "HyperText Transfer Protocol Secure",
+    "hafta": 3,
+    "tanim": "HTTP trafigini TLS ile sifreleyerek guvenli iletisim saglayan protokoldur.",
+    "ornek": "Bankacilik sitelerinde sifrelerimiz HTTPS ile sifrelenerek gider."
+  },
+  {
+    "id": 4,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Projedeki degisikliklerin bir mesajla Git deposuna kalici olarak kaydedilmesidir.",
+    "ornek": "Yeni bir sayfa ekledikten sonra git commit ile kayit aliriz."
+  },
+  {
     "id": 5,
     "terim": "Dal",
     "ingilizce": "Branch",
@@ -12,7 +44,7 @@
     "terim": "Paket yoneticisi",
     "ingilizce": "Package Manager",
     "hafta": 4,
-    "tanim": "Projedeki paketleri indirip yoneten aracdir.",
+    "tanim": "Projedeki paketleri indirip yoneten aractir.",
     "ornek": "npm install dayjs paketi kurar."
   },
   {
@@ -36,7 +68,7 @@
     "terim": "Flexbox",
     "ingilizce": "Flexible Box Layout",
     "hafta": 5,
-    "tanim": "Ogaleri yatay veya dikey hizalamayi saglayan CSS yapisidir.",
+    "tanim": "Ogeleri yatay veya dikey hizalamayi saglayan CSS yapisidir.",
     "ornek": "Menudeki ogeleri yan yana dizer."
   },
   {
@@ -111,5 +143,4 @@
     "tanim": "Bir bilesene disaridan gonderilen bilgilerdir.",
     "ornek": "Kart bilesenine baslik props olarak gider."
   }
-
 ]
