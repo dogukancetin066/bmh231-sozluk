@@ -1,0 +1,114 @@
+  },
+  {
+    "id": 5,
+    "terim": "Dal",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Ana kodu bozmadan ayri calismak icin acilan daldir.",
+    "ornek": "Yeni ozelligi branch uzerinde deneriz."
+  },
+  {
+    "id": 6,
+    "terim": "Paket yoneticisi",
+    "ingilizce": "Package Manager",
+    "hafta": 4,
+    "tanim": "Projedeki paketleri indirip yoneten aracdir.",
+    "ornek": "npm install dayjs paketi kurar."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "HTML etiketlerini anlamina gore kullanmaktir.",
+    "ornek": "Menu icin nav etiketi kullanilir."
+  },
+  {
+    "id": 8,
+    "terim": "Kutu modeli",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "HTML ogesinin icerik, bosluk ve kenarlik yapisidir.",
+    "ornek": "Padding iceride, margin disarida bosluk birakir."
+  },
+  {
+    "id": 9,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Ogaleri yatay veya dikey hizalamayi saglayan CSS yapisidir.",
+    "ornek": "Menudeki ogeleri yan yana dizer."
+  },
+  {
+    "id": 10,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "HTML sayfasinin tarayicidaki nesne yapisidir.",
+    "ornek": "JavaScript ile baslik yazisini degistiririz."
+  },
+  {
+    "id": 11,
+    "terim": "Olay dinleyicisi",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Tiklama gibi olaylari dinleyip kod calistirir.",
+    "ornek": "Butona tiklaninca mesaj gosterir."
+  },
+  {
+    "id": 12,
+    "terim": "Geri cagirma fonksiyonu",
+    "ingilizce": "Callback Function",
+    "hafta": 6,
+    "tanim": "Baska bir fonksiyona verilen ve sonra calisan fonksiyondur.",
+    "ornek": "Islem bitince callback calisir."
+  },
+  {
+    "id": 13,
+    "terim": "Olay dongusu",
+    "ingilizce": "Event Loop",
+    "hafta": 7,
+    "tanim": "JavaScript'in bekleyen islemleri sirayla calistirma sistemidir.",
+    "ornek": "Veri beklerken sayfa calismaya devam eder."
+  },
+  {
+    "id": 14,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Sonucu daha sonra belli olacak islemi temsil eder.",
+    "ornek": "Veri gelince Promise sonuc verir."
+  },
+  {
+    "id": 15,
+    "terim": "REST",
+    "ingilizce": "Representational State Transfer",
+    "hafta": 7,
+    "tanim": "API'lerin HTTP yontemleriyle calisma duzenidir.",
+    "ornek": "GET veriyi getirir, POST yeni veri ekler."
+  },
+  {
+    "id": 16,
+    "terim": "Bilesen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Tekrar kullanilabilen arayuz parcasidir.",
+    "ornek": "Ayni kart bilesenini bircok kez kullaniriz."
+  },
+  {
+    "id": 17,
+    "terim": "Durum",
+    "ingilizce": "State",
+    "hafta": 9,
+    "tanim": "Uygulamada degisebilen veridir.",
+    "ornek": "Sepete urun eklenince sayi artar."
+  },
+  {
+    "id": 18,
+    "terim": "Props",
+    "ingilizce": "Properties",
+    "hafta": 9,
+    "tanim": "Bir bilesene disaridan gonderilen bilgilerdir.",
+    "ornek": "Kart bilesenine baslik props olarak gider."
+  }
+]
