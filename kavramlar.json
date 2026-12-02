@@ -1,4 +1,4 @@
-  },
+[
   {
     "id": 5,
     "terim": "Dal",
@@ -111,4 +111,5 @@
     "tanim": "Bir bilesene disaridan gonderilen bilgilerdir.",
     "ornek": "Kart bilesenine baslik props olarak gider."
   }
+
 ]
