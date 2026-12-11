@@ -1,146 +1,179 @@
+
 [
   {
     "id": 1,
     "terim": "DNS",
     "ingilizce": "Domain Name System",
     "hafta": 3,
-    "tanim": "Alan adini sunucunun IP adresine ceviren sistemdir.",
-    "ornek": "Tarayiciya bozok.edu.tr yazinca once DNS sorgusu yapilir."
+    "tanim": "Alan adını sunucunun IP adresine çeviren sistemdir.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazınca önce DNS sorgusu yapılır."
   },
   {
     "id": 2,
     "terim": "Durum kodu",
     "ingilizce": "HTTP Status Code",
     "hafta": 3,
-    "tanim": "Sunucunun istegin sonucunu bildirmek icin dondurdugu uc basamakli sayidir.",
-    "ornek": "Sayfa bulunamadiginda 404, istek basarili oldugunda 200 doner."
+    "tanim": "Sunucunun isteğin sonucunu bildirmek için döndürdüğü üç basamaklı sayıdır.",
+    "ornek": "Sayfa bulunamadığında 404, istek başarılı olduğunda 200 döner."
   },
   {
     "id": 3,
     "terim": "HTTPS",
     "ingilizce": "HyperText Transfer Protocol Secure",
     "hafta": 3,
-    "tanim": "HTTP trafigini TLS ile sifreleyerek guvenli iletisim saglayan protokoldur.",
-    "ornek": "Bankacilik sitelerinde sifrelerimiz HTTPS ile sifrelenerek gider."
+    "tanim": "HTTP trafiğini TLS ile şifreleyerek güvenli iletişim sağlayan protokoldür.",
+    "ornek": "Bankacılık sitelerinde şifrelerimiz HTTPS ile şifrelenerek gider."
   },
   {
     "id": 4,
     "terim": "Commit",
     "ingilizce": "Commit",
     "hafta": 4,
-    "tanim": "Projedeki degisikliklerin bir mesajla Git deposuna kalici olarak kaydedilmesidir.",
-    "ornek": "Yeni bir sayfa ekledikten sonra git commit ile kayit aliriz."
+    "tanim": "Projedeki değişikliklerin bir mesajla Git deposuna kalıcı olarak kaydedilmesidir.",
+    "ornek": "Yeni bir sayfa ekledikten sonra git commit ile kayıt alırız."
   },
   {
     "id": 5,
     "terim": "Dal",
     "ingilizce": "Branch",
     "hafta": 4,
-    "tanim": "Ana kodu bozmadan ayri calismak icin acilan daldir.",
-    "ornek": "Yeni ozelligi branch uzerinde deneriz."
+    "tanim": "Ana koddan ayrılarak farklı geliştirmeler yapmak için oluşturulan bağımsız çalışma koludur.",
+    "ornek": "Yeni özelliği ana kodu etkilemeden ayrı bir branch üzerinde deneriz."
   },
   {
     "id": 6,
-    "terim": "Paket yoneticisi",
+    "terim": "Paket yöneticisi",
     "ingilizce": "Package Manager",
     "hafta": 4,
-    "tanim": "Projedeki paketleri indirip yoneten aractir.",
-    "ornek": "npm install dayjs paketi kurar."
+    "tanim": "Projede kullanılan paketleri indirip yöneten araçtır.",
+    "ornek": "npm install dayjs komutu paketi kurar."
   },
   {
     "id": 7,
     "terim": "Semantik HTML",
     "ingilizce": "Semantic HTML",
     "hafta": 5,
-    "tanim": "HTML etiketlerini anlamina gore kullanmaktir.",
-    "ornek": "Menu icin nav etiketi kullanilir."
+    "tanim": "HTML etiketlerini anlamlarına uygun şekilde kullanmaktır.",
+    "ornek": "Menü için nav etiketi kullanılır."
   },
   {
     "id": 8,
     "terim": "Kutu modeli",
     "ingilizce": "CSS Box Model",
     "hafta": 5,
-    "tanim": "HTML ogesinin icerik, bosluk ve kenarlik yapisidir.",
-    "ornek": "Padding iceride, margin disarida bosluk birakir."
+    "tanim": "HTML öğesinin içerik, boşluk ve kenarlık yapısıdır.",
+    "ornek": "Padding içeride, margin dışarıda boşluk bırakır."
   },
   {
     "id": 9,
     "terim": "Flexbox",
     "ingilizce": "Flexible Box Layout",
     "hafta": 5,
-    "tanim": "Ogeleri yatay veya dikey hizalamayi saglayan CSS yapisidir.",
-    "ornek": "Menudeki ogeleri yan yana dizer."
+    "tanim": "Öğeleri yatay veya dikey hizalamayı sağlayan CSS yapısıdır.",
+    "ornek": "Menüdeki öğeleri yan yana dizer."
   },
   {
     "id": 10,
     "terim": "DOM",
     "ingilizce": "Document Object Model",
     "hafta": 6,
-    "tanim": "HTML sayfasinin tarayicidaki nesne yapisidir.",
-    "ornek": "JavaScript ile baslik yazisini degistiririz."
+    "tanim": "HTML sayfasının tarayıcıdaki nesne yapısıdır.",
+    "ornek": "JavaScript ile başlık yazısını değiştiririz."
   },
   {
     "id": 11,
     "terim": "Olay dinleyicisi",
     "ingilizce": "Event Listener",
     "hafta": 6,
-    "tanim": "Tiklama gibi olaylari dinleyip kod calistirir.",
-    "ornek": "Butona tiklaninca mesaj gosterir."
+    "tanim": "Tıklama gibi olayları dinleyip ilgili kodun çalışmasını sağlar.",
+    "ornek": "Butona tıklanınca mesaj gösterir."
   },
   {
     "id": 12,
-    "terim": "Geri cagirma fonksiyonu",
+    "terim": "Geri çağırma fonksiyonu",
     "ingilizce": "Callback Function",
     "hafta": 6,
-    "tanim": "Baska bir fonksiyona verilen ve sonra calisan fonksiyondur.",
-    "ornek": "Islem bitince callback calisir."
+    "tanim": "Başka bir fonksiyona parametre olarak verilen ve daha sonra çalıştırılan fonksiyondur.",
+    "ornek": "İşlem bitince callback çalışır."
   },
   {
     "id": 13,
-    "terim": "Olay dongusu",
+    "terim": "Olay döngüsü",
     "ingilizce": "Event Loop",
     "hafta": 7,
-    "tanim": "JavaScript'in bekleyen islemleri sirayla calistirma sistemidir.",
-    "ornek": "Veri beklerken sayfa calismaya devam eder."
+    "tanim": "JavaScript'te bekleyen işlemlerin uygun olduğunda çalıştırılmasını sağlayan mekanizmadır.",
+    "ornek": "Veri beklerken sayfa çalışmaya devam eder."
   },
   {
     "id": 14,
     "terim": "Promise",
     "ingilizce": "Promise",
     "hafta": 7,
-    "tanim": "Sonucu daha sonra belli olacak islemi temsil eder.",
-    "ornek": "Veri gelince Promise sonuc verir."
+    "tanim": "Sonucu daha sonra belli olacak işlemi temsil eden yapıdır.",
+    "ornek": "Veri gelince Promise sonucunu verir."
   },
   {
     "id": 15,
     "terim": "REST",
     "ingilizce": "Representational State Transfer",
     "hafta": 7,
-    "tanim": "API'lerin HTTP yontemleriyle calisma duzenidir.",
+    "tanim": "Web servislerinin HTTP yöntemleri ve kaynaklar üzerinden iletişim kurmasını sağlayan mimari yaklaşımdır.",
     "ornek": "GET veriyi getirir, POST yeni veri ekler."
   },
   {
     "id": 16,
-    "terim": "Bilesen",
+    "terim": "Bileşen",
     "ingilizce": "Component",
     "hafta": 9,
-    "tanim": "Tekrar kullanilabilen arayuz parcasidir.",
-    "ornek": "Ayni kart bilesenini bircok kez kullaniriz."
+    "tanim": "Tekrar kullanılabilen arayüz parçasıdır.",
+    "ornek": "Aynı kart bileşenini birçok kez kullanırız."
   },
   {
     "id": 17,
     "terim": "Durum",
     "ingilizce": "State",
     "hafta": 9,
-    "tanim": "Uygulamada degisebilen veridir.",
-    "ornek": "Sepete urun eklenince sayi artar."
+    "tanim": "Uygulamada zamanla değişebilen veridir.",
+    "ornek": "Sepete ürün eklenince ürün sayısı artar."
   },
   {
     "id": 18,
     "terim": "Props",
     "ingilizce": "Properties",
     "hafta": 9,
-    "tanim": "Bir bilesene disaridan gonderilen bilgilerdir.",
-    "ornek": "Kart bilesenine baslik props olarak gider."
-  }
+    "tanim": "Bir bileşene dışarıdan gönderilen bilgilerdir.",
+    "ornek": "Kart bileşenine başlık props olarak gönderilir."
+  },
+{
+  "id": 19,
+  "terim": "Render",
+  "ingilizce": "Rendering",
+  "hafta": 10,
+  "tanim": "Veri ve şablonun birleştirilerek kullanıcının göreceği HTML sayfasına dönüştürülmesidir.",
+  "ornek": "Proje listesindeki veriler kart şablonuyla birleştirilerek sayfada gösterilir."
+},
+{
+  "id": 20,
+  "terim": "CSR",
+  "ingilizce": "Client-Side Rendering",
+  "hafta": 10,
+  "tanim": "HTML sayfasının tarayıcıda JavaScript kullanılarak oluşturulması yöntemidir.",
+  "ornek": "Tarayıcı JavaScript dosyasını çalıştırarak proje kartlarını oluşturur."
+},
+{
+  "id": 21,
+  "terim": "SSR",
+  "ingilizce": "Server-Side Rendering",
+  "hafta": 10,
+  "tanim": "HTML sayfasının kullanıcı isteği geldiğinde sunucu tarafında oluşturulması yöntemidir.",
+  "ornek": "Kullanıcı bir haber sayfasını açtığında sunucu HTML içeriğini oluşturup gönderir."
+},
+{
+  "id": 22,
+  "terim": "SSG",
+  "ingilizce": "Static Site Generation",
+  "hafta": 10,
+  "tanim": "HTML sayfalarının proje derlenirken önceden oluşturulması yöntemidir.",
+  "ornek": "Bir blog sitesinin sayfaları derleme sırasında hazırlanarak kullanıcılara gönderilir."
+}
 ]
