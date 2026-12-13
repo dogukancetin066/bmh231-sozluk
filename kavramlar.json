@@ -175,5 +175,29 @@
   "hafta": 10,
   "tanim": "HTML sayfalarının proje derlenirken önceden oluşturulması yöntemidir.",
   "ornek": "Bir blog sitesinin sayfaları derleme sırasında hazırlanarak kullanıcılara gönderilir."
+},
+{
+  "id": 23,
+  "terim": "Backend",
+  "ingilizce": "Backend",
+  "hafta": 11,
+  "tanim": "Uygulamanın sunucu tarafında çalışan, istekleri karşılayan ve verilerle ilgilenen bölümüdür.",
+  "ornek": "Kullanıcı giriş yaptığında şifreyi kontrol edip sonucu döndüren kısım backend'dir."
+},
+{
+  "id": 24,
+  "terim": "Yönlendirme",
+  "ingilizce": "Routing",
+  "hafta": 11,
+  "tanim": "Gelen isteğin adresini ve yöntemini, onu karşılayacak işlevle eşleştirmektir.",
+  "ornek": "GET /api/kavramlar isteği geldiğinde kavramları listeleyen işlev çalışır."
+},
+{
+  "id": 25,
+  "terim": "Ara katman",
+  "ingilizce": "Middleware",
+  "hafta": 11,
+  "tanim": "Her istekte asıl işlevden önce çalışan, oturum denetimi ve kayıt tutma gibi işlemleri yapan yapıdır.",
+  "ornek": "Kullanıcı giriş yapmış mı diye kontrol eden kod bir ara katman olarak çalışabilir."
 }
 ]
