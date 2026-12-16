@@ -4,11 +4,17 @@
     box-sizing: border-box;
 }
 body {
+      transition: background-color 0.25s ease, color 0.25s ease;
     font-family: Arial, sans-serif;
     background-color: #ffffff;
     color: #383838;
     line-height: 1.6;
 }
+body.dark-theme {
+  background: #111827;
+  color: #f9fafb;
+}
+
 
 header {
     background-color: #eebd08;
