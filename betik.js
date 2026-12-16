@@ -21,6 +21,21 @@ function kartlariGoster(kavramListesi) {
         kart.append(baslik, ingilizce, tanim, ornek, haftaBilgisi); kartlar.append(kart);
     });
 }
+const btn = document.getElementById('themeToggle');
+const saved = localStorage.getItem('theme');
+
+if (saved === 'dark') {
+  document.body.classList.add('dark-theme');
+  btn.setAttribute('aria-pressed', 'true');
+  btn.textContent = 'Açık Tema';
+}
+
+btn.addEventListener('click', () => {
+  const isDark = document.body.classList.toggle('dark-theme');
+  btn.setAttribute('aria-pressed', String(isDark));
+  btn.textContent = isDark ? 'Açık Tema' : 'Koyu Tema';
+  localStorage.setItem('theme', isDark ? 'dark' : 'light');
+});
 function filtrele() {
     const aranan = arama.value.toLocaleLowerCase("tr").trim();
     const bulunanlar = kavramlar.filter(kavram => {
