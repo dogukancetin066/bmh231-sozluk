@@ -1,4 +1,3 @@
-
 [
   {
     "id": 1,
@@ -144,60 +143,140 @@
     "tanim": "Bir bileşene dışarıdan gönderilen bilgilerdir.",
     "ornek": "Kart bileşenine başlık props olarak gönderilir."
   },
-{
-  "id": 19,
-  "terim": "Render",
-  "ingilizce": "Rendering",
-  "hafta": 10,
-  "tanim": "Veri ve şablonun birleştirilerek kullanıcının göreceği HTML sayfasına dönüştürülmesidir.",
-  "ornek": "Proje listesindeki veriler kart şablonuyla birleştirilerek sayfada gösterilir."
-},
-{
-  "id": 20,
-  "terim": "CSR",
-  "ingilizce": "Client-Side Rendering",
-  "hafta": 10,
-  "tanim": "HTML sayfasının tarayıcıda JavaScript kullanılarak oluşturulması yöntemidir.",
-  "ornek": "Tarayıcı JavaScript dosyasını çalıştırarak proje kartlarını oluşturur."
-},
-{
-  "id": 21,
-  "terim": "SSR",
-  "ingilizce": "Server-Side Rendering",
-  "hafta": 10,
-  "tanim": "HTML sayfasının kullanıcı isteği geldiğinde sunucu tarafında oluşturulması yöntemidir.",
-  "ornek": "Kullanıcı bir haber sayfasını açtığında sunucu HTML içeriğini oluşturup gönderir."
-},
-{
-  "id": 22,
-  "terim": "SSG",
-  "ingilizce": "Static Site Generation",
-  "hafta": 10,
-  "tanim": "HTML sayfalarının proje derlenirken önceden oluşturulması yöntemidir.",
-  "ornek": "Bir blog sitesinin sayfaları derleme sırasında hazırlanarak kullanıcılara gönderilir."
-},
-{
-  "id": 23,
-  "terim": "Backend",
-  "ingilizce": "Backend",
-  "hafta": 11,
-  "tanim": "Uygulamanın sunucu tarafında çalışan, istekleri karşılayan ve verilerle ilgilenen bölümüdür.",
-  "ornek": "Kullanıcı giriş yaptığında şifreyi kontrol edip sonucu döndüren kısım backend'dir."
-},
-{
-  "id": 24,
-  "terim": "Yönlendirme",
-  "ingilizce": "Routing",
-  "hafta": 11,
-  "tanim": "Gelen isteğin adresini ve yöntemini, onu karşılayacak işlevle eşleştirmektir.",
-  "ornek": "GET /api/kavramlar isteği geldiğinde kavramları listeleyen işlev çalışır."
-},
-{
-  "id": 25,
-  "terim": "Ara katman",
-  "ingilizce": "Middleware",
-  "hafta": 11,
-  "tanim": "Her istekte asıl işlevden önce çalışan, oturum denetimi ve kayıt tutma gibi işlemleri yapan yapıdır.",
-  "ornek": "Kullanıcı giriş yapmış mı diye kontrol eden kod bir ara katman olarak çalışabilir."
-}
+  {
+    "id": 19,
+    "terim": "Render",
+    "ingilizce": "Rendering",
+    "hafta": 10,
+    "tanim": "Veriyi şablona yerleştirip ekranda görünen sayfayı oluşturmaktır.",
+    "ornek": "Listedeki veriler kart olarak sayfaya basılır."
+  },
+  {
+    "id": 20,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfanın tarayıcıda JavaScript ile oluşturulmasıdır.",
+    "ornek": "Bu sözlükte kartları tarayıcıda JavaScript çizer."
+  },
+  {
+    "id": 21,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfanın istek gelince sunucuda hazırlanıp gönderilmesidir.",
+    "ornek": "Haber sitesinde sayfa sunucuda hazırlanıp gelir."
+  },
+  {
+    "id": 22,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların yayına çıkmadan önce hazır hale getirilmesidir.",
+    "ornek": "Blog sayfaları derlenirken önceden oluşturulur."
+  },
+  {
+    "id": 23,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Uygulamanın sunucuda çalışan ve veriyle ilgilenen kısmıdır.",
+    "ornek": "Giriş yaparken şifreyi kontrol eden kısım backend'dir."
+  },
+  {
+    "id": 24,
+    "terim": "Yönlendirme",
+    "ingilizce": "Routing",
+    "hafta": 11,
+    "tanim": "Gelen isteği adresine göre doğru fonksiyona yönlendirmektir.",
+    "ornek": "/api/kavramlar isteği kavramları listeleyen fonksiyona gider."
+  },
+  {
+    "id": 25,
+    "terim": "Ara katman",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "İstek ile asıl işlev arasında çalışan yapıdır.",
+    "ornek": "Kullanıcı giriş yapmış mı diye kontrol eder."
+  },
+  {
+    "id": 26,
+    "terim": "Veritabanı",
+    "ingilizce": "Database",
+    "hafta": 12,
+    "tanim": "Verilerin düzenli şekilde saklandığı yerdir.",
+    "ornek": "Öğrenci bilgileri veritabanında tutulur."
+  },
+  {
+    "id": 27,
+    "terim": "Veritabanı Yönetim Sistemi",
+    "ingilizce": "Database Management System (DBMS)",
+    "hafta": 12,
+    "tanim": "Veritabanını yöneten yazılımdır.",
+    "ornek": "PostgreSQL ve MySQL birer DBMS'dir."
+  },
+  {
+    "id": 28,
+    "terim": "İlişkisel Veritabanı",
+    "ingilizce": "Relational Database",
+    "hafta": 12,
+    "tanim": "Verilerin tablolarda tutulduğu ve tabloların birbirine bağlandığı veritabanıdır.",
+    "ornek": "Öğrenci ve ders tabloları birbirine bağlanır."
+  },
+  {
+    "id": 29,
+    "terim": "Birincil Anahtar",
+    "ingilizce": "Primary Key",
+    "hafta": 12,
+    "tanim": "Tablodaki her kaydı ayıran benzersiz alandır.",
+    "ornek": "Her öğrencinin okul numarası."
+  },
+  {
+    "id": 30,
+    "terim": "Yabancı Anahtar",
+    "ingilizce": "Foreign Key",
+    "hafta": 12,
+    "tanim": "Başka bir tablodaki kaydı gösteren alandır.",
+    "ornek": "Kavramlar tablosundaki hafta_no, haftalar tablosunu gösterir."
+  },
+  {
+    "id": 31,
+    "terim": "SQL",
+    "ingilizce": "Structured Query Language",
+    "hafta": 12,
+    "tanim": "Veritabanından veri okumak ve değiştirmek için kullanılan dildir.",
+    "ornek": "SELECT ile kavramları listeleriz."
+  },
+  {
+    "id": 32,
+    "terim": "CRUD",
+    "ingilizce": "Create, Read, Update, Delete",
+    "hafta": 12,
+    "tanim": "Ekleme, okuma, güncelleme ve silme işlemlerinin ortak adıdır.",
+    "ornek": "Yeni kavram eklemek ve silmek CRUD'dur."
+  },
+  {
+    "id": 33,
+    "terim": "İşlem",
+    "ingilizce": "Transaction",
+    "hafta": 12,
+    "tanim": "Birlikte yapılması gereken veritabanı işlemlerinin tek parça sayılmasıdır.",
+    "ornek": "Havalede bir hesaptan para düşer, diğerine eklenir."
+  },
+  {
+    "id": 34,
+    "terim": "NoSQL",
+    "ingilizce": "Not Only SQL",
+    "hafta": 12,
+    "tanim": "Verileri tablo yerine belge gibi farklı yapılarda saklayan veritabanlarıdır.",
+    "ornek": "MongoDB verileri JSON benzeri belgelerde tutar."
+  },
+  {
+    "id": 35,
+    "terim": "SQL Enjeksiyonu",
+    "ingilizce": "SQL Injection",
+    "hafta": 12,
+    "tanim": "Kullanıcı girdisi ile sorgunun bozulduğu güvenlik açığıdır.",
+    "ornek": "Giriş kutusuna SQL komutu yazarak veriye ulaşmaya çalışmak."
+  }
 ]
