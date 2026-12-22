@@ -238,45 +238,5 @@
     "hafta": 12,
     "tanim": "Başka bir tablodaki kaydı gösteren alandır.",
     "ornek": "Kavramlar tablosundaki hafta_no, haftalar tablosunu gösterir."
-  },
-  {
-    "id": 31,
-    "terim": "SQL",
-    "ingilizce": "Structured Query Language",
-    "hafta": 12,
-    "tanim": "Veritabanından veri okumak ve değiştirmek için kullanılan dildir.",
-    "ornek": "SELECT ile kavramları listeleriz."
-  },
-  {
-    "id": 32,
-    "terim": "CRUD",
-    "ingilizce": "Create, Read, Update, Delete",
-    "hafta": 12,
-    "tanim": "Ekleme, okuma, güncelleme ve silme işlemlerinin ortak adıdır.",
-    "ornek": "Yeni kavram eklemek ve silmek CRUD'dur."
-  },
-  {
-    "id": 33,
-    "terim": "İşlem",
-    "ingilizce": "Transaction",
-    "hafta": 12,
-    "tanim": "Birlikte yapılması gereken veritabanı işlemlerinin tek parça sayılmasıdır.",
-    "ornek": "Havalede bir hesaptan para düşer, diğerine eklenir."
-  },
-  {
-    "id": 34,
-    "terim": "NoSQL",
-    "ingilizce": "Not Only SQL",
-    "hafta": 12,
-    "tanim": "Verileri tablo yerine belge gibi farklı yapılarda saklayan veritabanlarıdır.",
-    "ornek": "MongoDB verileri JSON benzeri belgelerde tutar."
-  },
-  {
-    "id": 35,
-    "terim": "SQL Enjeksiyonu",
-    "ingilizce": "SQL Injection",
-    "hafta": 12,
-    "tanim": "Kullanıcı girdisi ile sorgunun bozulduğu güvenlik açığıdır.",
-    "ornek": "Giriş kutusuna SQL komutu yazarak veriye ulaşmaya çalışmak."
   }
 ]
