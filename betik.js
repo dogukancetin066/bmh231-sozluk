@@ -7,7 +7,7 @@ let hafta = "tumu";
 function kartlariGoster(kavramListesi) {
     kartlar.replaceChildren();
   if (kavramListesi.length === 0) {
-        durum.textContent = "Aramanıza uygun kavram yok.";
+        durum.textContent = "Sonuç yok.";
         return;
     }
     durum.textContent = kavramListesi.length + " kavram gösteriliyor";
