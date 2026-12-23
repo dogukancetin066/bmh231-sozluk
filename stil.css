@@ -13,6 +13,11 @@ body {
 body.dark-theme {
     background: #111827;
     color: #f9fafb;
+}body.dark-theme button.secili {
+    background-color: #9dd4f7;
+}
+button.secili {
+    background: #ffe900;
 }
 
 body.dark-theme header,
