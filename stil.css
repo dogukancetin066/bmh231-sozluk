@@ -142,10 +142,9 @@ footer {
     padding: 20px;
 }
 #themeToggle{
-	position: fixed;
-	top: 65px;
-	transform: translatex(1411px) translatey(582px);
-	right: auto;
+	position: sticky;
+	top: 90vh;
+	left: 90vw;
 	box-shadow: 0 8px 12px 0px rgb(0 0 0 / 51%);
 }
 @media (max-width: 600px) {
